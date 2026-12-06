@@ -19,25 +19,29 @@
   let tagLoaded = false;
 
   const downloadLinks = document.querySelectorAll("a[data-app-store]");
-  const redditCampaign = "ready_reddit_watchapps_dec26";
-  const redditTags = new URLSearchParams({
-    utm_source: "reddit",
-    utm_medium: "organic_social",
-    utm_campaign: redditCampaign,
-  });
+  const campaignBySource = new Map([
+    ["reddit", "ready_reddit_watchapps_dec26"],
+    ["facebook", "ready_fb_runners50plus_dec26"],
+  ]);
   const incomingTags = new URLSearchParams(location.search);
-  const isRedditPilot = [...redditTags].every(([name, value]) => {
-    const matches = incomingTags.getAll(name);
-    return matches.length === 1 && matches[0] === value;
+  const source = incomingTags.get("utm_source");
+  const campaign = campaignBySource.get(source);
+  const campaignTags = new URLSearchParams({
+    utm_source: source,
+    utm_medium: "organic_social",
+    utm_campaign: campaign,
   });
   const pageUrl = new URL("https://www.alma-innovations.com/ready");
 
-  if (isRedditPilot) {
-    pageUrl.search = redditTags.toString();
+  if (campaign && [...campaignTags].every(([name, value]) => {
+    const matches = incomingTags.getAll(name);
+    return matches.length === 1 && matches[0] === value;
+  })) {
+    pageUrl.search = campaignTags.toString();
 
     for (const link of downloadLinks) {
       const destination = new URL(link.href);
-      destination.searchParams.set("ct", redditCampaign);
+      destination.searchParams.set("ct", campaign);
       link.href = destination.href;
     }
   }
