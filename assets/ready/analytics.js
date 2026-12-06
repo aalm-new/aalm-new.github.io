@@ -52,7 +52,7 @@
       cookie_prefix: cookiePrefix,
       cookie_domain: location.hostname,
     });
-    send("event", "page_view", pageData);
+    send("event", "page_view", { ...pageData, send_to: measurementId });
 
     const tag = document.createElement("script");
     tag.async = true;
@@ -113,7 +113,12 @@
   for (const link of document.querySelectorAll("a[data-app-store]")) {
     function recordClick() {
       if (preference === "allow") {
-        send("event", "app_store_click", { ...pageData, transport_type: "beacon" });
+        send("event", "app_store_click", {
+          ...pageData,
+          send_to: measurementId,
+          cta_position: link.dataset.appStore,
+          transport_type: "beacon",
+        });
       }
     }
 
