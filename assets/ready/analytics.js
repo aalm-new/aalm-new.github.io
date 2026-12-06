@@ -19,13 +19,14 @@
   let tagLoaded = false;
 
   const downloadLinks = document.querySelectorAll("a[data-app-store]");
-  const campaignBySource = new Map([
-    ["reddit", "ready_reddit_watchapps_dec26"],
-    ["facebook", "ready_fb_runners50plus_dec26"],
+  const campaignSources = new Map([
+    ["ready_reddit_watchapps_dec26", "reddit"],
+    ["ready_fb_runners50plus_dec26", "facebook"],
+    ["ready_fb_applewatchapps_dec26", "facebook"],
   ]);
   const incomingTags = new URLSearchParams(location.search);
-  const source = incomingTags.get("utm_source");
-  const campaign = campaignBySource.get(source);
+  const campaign = incomingTags.get("utm_campaign");
+  const source = campaignSources.get(campaign);
   const campaignTags = new URLSearchParams({
     utm_source: source,
     utm_medium: "organic_social",
@@ -33,7 +34,7 @@
   });
   const pageUrl = new URL("https://www.alma-innovations.com/ready");
 
-  if (campaign && [...campaignTags].every(([name, value]) => {
+  if (source && [...campaignTags].every(([name, value]) => {
     const matches = incomingTags.getAll(name);
     return matches.length === 1 && matches[0] === value;
   })) {
