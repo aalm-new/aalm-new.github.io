@@ -1,127 +1,163 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ready • Recovery & Readiness from Apple Health</title>
-<meta name="description" content="Ready turns your Apple Health data into a simple daily readiness score. Know when to push hard and when to recover.">
-<meta name="keywords" content="ready,HRV,heart rate variability,readiness,recovery,sleep tracking,training load,Apple Health,Apple Watch,wellness">
-<style>
-  :root { --brand:#003366; --ink:#333; --bg:#f5f5f5; --card:#fff; --cta:#0a66ff; --green:#34c759; --yellow:#ffcc00; --red:#ff3b30 }
-  *{box-sizing:border-box}
-  body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
-  header{background:var(--brand);color:#fff;padding:48px 20px;text-align:center}
-  header h1{margin:0 0 8px;font-size:2rem}
-  header p{margin:0;font-size:1.05rem;opacity:.9}
-  nav{background:#0b3a73;color:#fff}
-  nav .wrap{max-width:1100px;margin:0 auto;display:flex;gap:16px;flex-wrap:wrap;padding:10px 16px}
-  nav a{color:#fff;text-decoration:none;padding:6px 8px;border-radius:6px}
-  nav a:hover{background:rgba(255,255,255,.15)}
-  main{max-width:1100px;margin:32px auto;padding:0 16px;display:grid;gap:16px}
-  .card{background:var(--card);padding:24px;border-radius:12px;box-shadow:0 2px 6px rgba(0,0,0,.06)}
-  h2{color:var(--brand);margin-top:0}
-  .grid{display:grid;gap:14px}
-  .grid-3{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
-  .light{display:inline-block;width:14px;height:14px;border-radius:50%;margin-right:6px;vertical-align:middle}
-  .light-green{background:var(--green)}
-  .light-yellow{background:var(--yellow)}
-  .light-red{background:var(--red)}
-  .feature-list{list-style:none;padding:0;margin:0}
-  .feature-list li{padding:8px 0;border-bottom:1px solid #eee}
-  .feature-list li:last-child{border:none}
-  .tag{display:inline-block;background:#e8f0fe;color:var(--brand);padding:2px 10px;border-radius:6px;font-size:.85rem;font-weight:600;margin-left:6px}
-  .muted{color:#666;font-size:.95rem}
-  .cta{display:inline-block;background:var(--cta);color:#fff;padding:12px 18px;border-radius:12px;text-decoration:none;font-weight:600}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ready — HRV, Recovery &amp; Readiness for Apple Watch</title>
+  <meta name="description" content="See how recovered you are with Ready. Turn Apple Watch sleep, HRV and resting heart rate into a daily readiness score. Free on the App Store.">
+  <link rel="canonical" href="https://www.alma-innovations.com/ready">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ready — See how recovered you are">
+  <meta property="og:description" content="A daily readiness score from the Apple Watch you already wear.">
+  <meta property="og:url" content="https://www.alma-innovations.com/ready">
+  <meta property="og:image" content="https://www.alma-innovations.com/assets/ready/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Ready readiness dashboard on iPhone alongside the Ready Apple Watch app.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#f7f8f2">
+  <link rel="icon" type="image/webp" href="/assets/ready/icon.webp">
+  <link rel="stylesheet" href="/assets/ready/landing.css">
+  <script defer src="/assets/ready/analytics.js" data-measurement-id="G-6N7XH1QGH4"></script>
 </head>
 <body>
-<header>
-  <h1>Ready</h1>
-  <p>Daily readiness and recovery from your Apple Health data</p>
-  <a href="https://apps.apple.com/app/ready-readiness-score/id6761247524" style="display:inline-block;margin-top:16px"><img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" alt="Download on the App Store" style="height:44px"></a>
-</header>
+  <header class="shell site-header">
+    <a class="wordmark" href="/ready" aria-label="Ready home">
+      <img src="/assets/ready/icon.webp" alt="" width="38" height="38">
+      Ready
+    </a>
+    <nav aria-label="On this page">
+      <a href="#how-it-works">How it works</a>
+      <a href="#pricing">Pricing</a>
+    </nav>
+  </header>
 
-<nav>
-  <div class="wrap">
-    <a href="index.html">Home</a>
-    <a href="serenity-time.html">Serenity Time</a>
-    <a href="support.html">Support</a>
-    <a href="privacy.html">Privacy</a>
-    <a href="terms.html">Terms</a>
-  </div>
-</nav>
+  <main>
+    <section class="shell hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> Recovery for Apple Watch</p>
+        <h1 id="hero-title">Train hard.<br> <em>Recover smart.</em></h1>
+        <p class="hero-description">See how recovered you are each morning. Ready turns your Apple Watch sleep, HRV and resting heart rate into one daily readiness score.</p>
+        <a class="store-link" href="https://apps.apple.com/app/id6761247524?pt=128048036&amp;ct=ready_landing&amp;mt=8" data-app-store="hero">
+          <img src="/assets/ready/app-store-badge.svg" alt="Download on the App Store" width="144" height="48">
+        </a>
+        <p class="store-note">Free daily score. Optional Ready Pro.</p>
+      </div>
+      <figure class="hero-visual">
+        <div class="hero-visual-content">
+          <img class="phone hero-phone" src="/assets/ready/readiness.webp" alt="Ready iPhone dashboard showing a sample readiness score and its contributing metrics" width="630" height="1369" fetchpriority="high">
+          <div class="watch-frame">
+            <img src="/assets/ready/watch.webp" alt="Ready on Apple Watch with a green Ready to Push status" width="368" height="426">
+          </div>
+        </div>
+        <figcaption>Example data</figcaption>
+      </figure>
+    </section>
 
-<main>
-  <section class="card">
-    <h2>How it works</h2>
-    <p>Ready reads your Apple Health metrics each morning and gives you a clear readiness signal:</p>
-    <ul style="list-style:none;padding:0">
-      <li><span class="light light-green"></span><strong>Green</strong> &mdash; Time to push harder. Your body is primed for peak performance.</li>
-      <li style="margin-top:8px"><span class="light light-yellow"></span><strong>Yellow</strong> &mdash; Maintain and listen. Focus on technique, not intensity.</li>
-      <li style="margin-top:8px"><span class="light light-red"></span><strong>Red</strong> &mdash; Active recovery day. Rest, mobility, or light walking.</li>
-    </ul>
-    <p class="muted">Your readiness score (0&ndash;100) is calculated from HRV, resting heart rate, sleep quality, and respiratory rate using personalised z-score thresholds &mdash; no generic benchmarks.</p>
-    <p style="margin-top:16px"><a href="https://apps.apple.com/app/ready-readiness-score/id6761247524" class="cta">Download Free on the App Store</a></p>
-  </section>
+    <section class="shell review" aria-label="App Store review">
+      <div class="review-meta">
+        <div class="stars" aria-label="5 out of 5 stars" role="img">★★★★★</div>
+        <a href="https://apps.apple.com/il/app/id6761247524?see-all=reviews">App Store review · Israel</a>
+      </div>
+      <blockquote>“Works like a charm with my Apple Watch”</blockquote>
+    </section>
 
-  <section class="card">
-    <h2>Key features</h2>
-    <div class="grid grid-3">
-      <div>
-        <h3>Readiness dashboard</h3>
-        <p class="muted">Traffic-light status, readiness score, and metric breakdowns at a glance.</p>
+    <section class="shell walkthrough" id="how-it-works" aria-labelledby="walkthrough-title">
+      <div class="section-intro">
+        <p class="eyebrow">Inside Ready</p>
+        <h2 id="walkthrough-title">From last night<br>to today’s plan.</h2>
+        <p>See what moved your score, check in with how you feel and spot changes over time. Screens show example data.</p>
       </div>
-      <div>
-        <h3>Trends &amp; charts</h3>
-        <p class="muted">7-day and 30-day charts for HRV, resting heart rate, sleep, and overall readiness.</p>
+      <div class="screens">
+        <figure>
+          <div class="screen-image">
+            <img class="phone" src="/assets/ready/plan.webp" alt="Ready’s daily plan and check-in with four options for how you feel" width="460" height="999" loading="lazy" decoding="async">
+          </div>
+          <figcaption>
+            <h3>Decide how hard to go</h3>
+            <p>Use your readiness signal and check in with how you feel before you train.</p>
+          </figcaption>
+        </figure>
+        <figure>
+          <div class="screen-image">
+            <img class="phone" src="/assets/ready/trends.webp" alt="Readiness history with a chart and calendar of daily scores" width="460" height="999" loading="lazy" decoding="async">
+          </div>
+          <figcaption>
+            <h3>See recovery over time</h3>
+            <p>Follow your readiness, HRV, sleep and resting heart rate in one place.</p>
+          </figcaption>
+        </figure>
+        <figure>
+          <div class="screen-image">
+            <img class="phone" src="/assets/ready/patterns.webp" alt="Ready’s trend cards and a Your Patterns summary comparing tagged mornings" width="460" height="999" loading="lazy" decoding="async">
+          </div>
+          <figcaption>
+            <h3>Find your patterns</h3>
+            <p>Tag things like alcohol or a late meal and compare your recovery across mornings.</p>
+          </figcaption>
+        </figure>
       </div>
-      <div>
-        <h3>Smart insights</h3>
-        <p class="muted">Plain-language explanations of why your body feels the way it does today.</p>
+    </section>
+
+    <section class="pricing-band" id="pricing" aria-labelledby="pricing-title">
+      <div class="shell pricing">
+        <div>
+          <p class="eyebrow">Free daily readiness</p>
+          <h2 id="pricing-title">Start with your<br>next morning.</h2>
+          <p>The daily score stays free. Explore all features for 14 days, then choose whether to keep Pro for longer history and deeper trends.</p>
+          <a class="store-link" href="https://apps.apple.com/app/id6761247524?pt=128048036&amp;ct=ready_landing&amp;mt=8" data-app-store="pricing">
+            <img src="/assets/ready/app-store-badge.svg" alt="Download on the App Store" width="144" height="48" loading="lazy">
+          </a>
+        </div>
+        <div class="plans">
+          <h3>Ready Pro</h3>
+          <dl>
+            <div><dt>Monthly</dt><dd>$1.99</dd></div>
+            <div><dt>Annual</dt><dd>$19.99</dd></div>
+            <div><dt>Lifetime</dt><dd>$29.99</dd></div>
+          </dl>
+          <p>U.S. App Store prices. Local prices may vary.</p>
+        </div>
       </div>
+    </section>
+
+    <section class="shell faq" aria-labelledby="faq-title">
+      <h2 id="faq-title">Good to know</h2>
       <div>
-        <h3>Subjective check-in</h3>
-        <p class="muted">Log how you feel (wrecked, off, good, on fire) and let the score adapt.</p>
+        <details>
+          <summary>What do I need to use Ready?</summary>
+          <p>An iPhone with iOS 17 or later and overnight metrics in Apple Health. If you use the Ready app on Apple Watch, it requires watchOS 11 or later.</p>
+        </details>
+        <details>
+          <summary>What goes into the readiness score?</summary>
+          <p>Ready compares your recent heart rate variability (HRV), resting heart rate, sleep and respiratory rate with your personal baseline.</p>
+        </details>
+        <details>
+          <summary>Does Ready upload my health data?</summary>
+          <p>Ready processes your health data on your device and does not require an account. <a href="/privacy.html">Read the app privacy policy.</a></p>
+        </details>
       </div>
-      <div>
-        <h3>Apple Watch app</h3>
-        <p class="muted">See your readiness status and complications on your wrist.</p>
-      </div>
-      <div>
-        <h3>Widgets</h3>
-        <p class="muted">Home screen and lock screen widgets for instant readiness checks.</p>
-      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <a href="/">ALMA INNOVATIONS LTD</a>
+      <nav aria-label="Company links">
+        <a href="/support.html">Support</a>
+        <a href="/privacy.html">Privacy</a>
+        <a href="/terms.html">Terms</a>
+        <button id="open-analytics-choices" type="button" hidden>Analytics choices</button>
+      </nav>
     </div>
-  </section>
-
-  <section class="card">
-    <h2>Pro features</h2>
-    <p>Start with a 14-day free trial. Then choose a plan:</p>
-    <ul class="feature-list">
-      <li>Unlimited history &mdash; track progress over months and years <span class="tag">Pro</span></li>
-      <li>Advanced trends &mdash; longer-term patterns and deeper analysis <span class="tag">Pro</span></li>
-      <li>Data export &mdash; CSV and JSON export of your health data <span class="tag">Pro</span></li>
-      <li>Custom reminders &mdash; pick your own check-in and summary times <span class="tag">Pro</span></li>
-      <li>Weekly summary &mdash; compact recap of recovery, sleep, and readiness <span class="tag">Pro</span></li>
-      <li>Multiple profiles &mdash; track family members or different activities <span class="tag">Pro</span></li>
-    </ul>
-    <p class="muted" style="margin-top:12px">Monthly $1.99 &bull; Annual $19.99 &bull; Lifetime $29.99<br>U.S. App Store prices. Local prices may vary.</p>
-  </section>
-
-  <section class="card">
-    <h2>Privacy first</h2>
-    <p>Your health data is processed entirely on your device. We never see, store, or sell it. <a href="privacy.html">Read our full privacy policy.</a></p>
-  </section>
-
-  <section class="card">
-    <h2>Support</h2>
-    <p>Email: <a href="mailto:support@alma-innovations.com">support@alma-innovations.com</a></p>
-    <p class="muted">Built by ALMA INNOVATIONS LTD.</p>
-  </section>
-</main>
-
-<footer style="text-align:center;background:#003366;color:#fff;padding:18px">
-  &copy; 2025 ALMA INNOVATIONS LTD
-</footer>
+  </footer>
+  <aside class="analytics-choices" id="analytics-choices" aria-labelledby="analytics-title" hidden>
+    <h2 id="analytics-title">Website analytics</h2>
+    <p>Allow Google Analytics to use analytics cookies to count visits and App Store clicks on this page. Your health data stays on your device. <a href="https://policies.google.com/technologies/partner-sites">Google’s data practices</a></p>
+    <div>
+      <button id="allow-analytics" type="button">Allow analytics</button>
+      <button id="decline-analytics" type="button">Skip analytics</button>
+    </div>
+  </aside>
 </body>
 </html>
