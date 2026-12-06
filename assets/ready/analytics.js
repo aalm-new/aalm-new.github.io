@@ -18,8 +18,32 @@
   let preference;
   let tagLoaded = false;
 
+  const downloadLinks = document.querySelectorAll("a[data-app-store]");
+  const redditCampaign = "ready_reddit_watchapps_dec26";
+  const redditTags = new URLSearchParams({
+    utm_source: "reddit",
+    utm_medium: "organic_social",
+    utm_campaign: redditCampaign,
+  });
+  const incomingTags = new URLSearchParams(location.search);
+  const isRedditPilot = [...redditTags].every(([name, value]) => {
+    const matches = incomingTags.getAll(name);
+    return matches.length === 1 && matches[0] === value;
+  });
+  const pageUrl = new URL("https://www.alma-innovations.com/ready");
+
+  if (isRedditPilot) {
+    pageUrl.search = redditTags.toString();
+
+    for (const link of downloadLinks) {
+      const destination = new URL(link.href);
+      destination.searchParams.set("ct", redditCampaign);
+      link.href = destination.href;
+    }
+  }
+
   const pageData = {
-    page_location: "https://www.alma-innovations.com/ready",
+    page_location: pageUrl.href,
     page_referrer: "",
   };
 
@@ -110,7 +134,7 @@
   allowButton.addEventListener("click", () => savePreference("allow"));
   declineButton.addEventListener("click", () => savePreference("decline"));
 
-  for (const link of document.querySelectorAll("a[data-app-store]")) {
+  for (const link of downloadLinks) {
     function recordClick() {
       if (preference === "allow") {
         send("event", "app_store_click", {
